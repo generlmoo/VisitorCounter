@@ -1,0 +1,7 @@
+name = "visitor-counter"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[[kv_namespaces]]
+binding = "VISITOR_KV"
+id = "b476e62dc48c4716b4be3e3f30ead015"
